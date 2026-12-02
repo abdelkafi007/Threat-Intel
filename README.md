@@ -13,7 +13,7 @@ A fast, automated command-line tool built for SOC analysts. Instead of manually 
   ```bash
   python3 -m venv .venv
   source .venv/bin/activate
-  pip install -r requirement.txt
+  pip install -r requirements.txt
   ```
 
 2. **Add your API keys**
